@@ -28,7 +28,7 @@ const OPTIONS = [
   {
     id: 'neutral',
     label: 'Нейтрально',
-    labelCn: '一般',
+    labelCn: '中立',
     icon: Minus,
     color: '#6b7280',
     bgColor: 'bg-gray-50'

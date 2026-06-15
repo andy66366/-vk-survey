@@ -32,7 +32,7 @@ const OPTIONS = [
   {
     id: 'neutral',
     label: 'Нейтрально',
-    labelCn: '一般',
+    labelCn: '中立',
     description: 'Ни хорошо, ни плохо',
     icon: Minus,
     iconColor: '#6b7280',
